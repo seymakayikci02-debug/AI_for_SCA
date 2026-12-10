@@ -1,0 +1,31 @@
+Original ELF SHA256: 9bbd83a6a2f76e5b2858f6bfe2ae74388e5b0a93d6e1fffaa3b6b3474f25835e
+Patched ELF SHA256: db586ae02dd8b5db5402c861f31ba35eb2e5bd2d1d2a72d1dce24f660442703f
+Patched MEM SHA256: 3e136a9dbf51ff6fd3ee529bc9da0b65337c6ca63704b43da54dee2b6cd05601
+Signature: 0x813be500
+Stack and heap upper limit: 0xa0000000
+Strcmp relocated: 0x813bf500; stubs: 0x800303d4..0x8003051b
+Original and patched MEM each verified word-for-word against respective load segment: 5537101 words
+22 FMA sites replaced, 0 remain in original code range
+8000adc8 70f5f743 fmadd.s  -> 800303d4 (7 words; scratch saved=True)
+8000cb64 78c5f7c3 fmadd.s  -> 800303f0 (7 words; scratch saved=True)
+8000cc70 78c5f7c3 fmadd.s  -> 8003040c (7 words; scratch saved=True)
+8000f99c 78c5f7c3 fmadd.s  -> 80030428 (7 words; scratch saved=True)
+8001fe58 492c7c43 fmadd.s  -> 80030444 (3 words; scratch saved=False)
+8001fe7c 492c7543 fmadd.s  -> 80030450 (3 words; scratch saved=False)
+8001fea0 79957743 fmadd.s  -> 8003045c (3 words; scratch saved=False)
+8001ff9c 3025f6c3 fmadd.s  -> 80030468 (3 words; scratch saved=False)
+8001ffcc 3025f7c3 fmadd.s  -> 80030474 (3 words; scratch saved=False)
+8001ffd8 70a7f7c3 fmadd.s  -> 80030480 (3 words; scratch saved=False)
+8002d5ac 58e6f743 fmadd.s  -> 8003048c (3 words; scratch saved=False)
+8002d5b4 00d77743 fmadd.s  -> 80030498 (3 words; scratch saved=False)
+8002d5b8 50d77743 fmadd.s  -> 800304a4 (3 words; scratch saved=False)
+8002d5bc 58d77743 fmadd.s  -> 800304b0 (3 words; scratch saved=False)
+8002d5c4 58d7774b fnmsub.s -> 800304bc (3 words; scratch saved=False)
+8002d648 68f777c3 fmadd.s  -> 800304c8 (3 words; scratch saved=False)
+8002d65c 58f777c3 fmadd.s  -> 800304d4 (3 words; scratch saved=False)
+8002d660 60f777c3 fmadd.s  -> 800304e0 (3 words; scratch saved=False)
+8002d664 68f777c3 fmadd.s  -> 800304ec (3 words; scratch saved=False)
+8002d66c 68f7774b fnmsub.s -> 800304f8 (3 words; scratch saved=False)
+8002d738 70f6f7c3 fmadd.s  -> 80030504 (3 words; scratch saved=False)
+8002d74c 68c7f64b fnmsub.s -> 80030510 (3 words; scratch saved=False)
+Static verification only; no execution performed. Split operations round twice.

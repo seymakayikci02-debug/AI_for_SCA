@@ -1,0 +1,314 @@
+[MONITOR] Report interval: 1800 seconds
+sig[0]:0 address:813b4ac0 pc:80000340
+sig[0]:0 address:813b4ac0 pc:80000340
+sig[0]:0 address:813b4ac0 pc:80000340
+sig[0]:0 address:813b4ac0 pc:80000340
+sig[0]:0 address:813b4ac0 pc:80000340
+sig[1]:0 address:813b4ac4 pc:80000340
+sig[1]:0 address:813b4ac4 pc:80000340
+sig[1]:0 address:813b4ac4 pc:80000340
+sig[1]:0 address:813b4ac4 pc:80000340
+sig[1]:0 address:813b4ac4 pc:80000340
+sig[2]:0 address:813b4ac8 pc:80000340
+sig[2]:0 address:813b4ac8 pc:80000340
+sig[2]:0 address:813b4ac8 pc:80000340
+sig[2]:0 address:813b4ac8 pc:80000340
+sig[2]:0 address:813b4ac8 pc:80000340
+sig[3]:0 address:813b4acc pc:80000340
+sig[3]:0 address:813b4acc pc:80000340
+sig[3]:0 address:813b4acc pc:80000340
+sig[3]:0 address:813b4acc pc:80000340
+sig[3]:0 address:813b4acc pc:80000340
+sig[4]:0 address:813b4ad0 pc:80000340
+sig[4]:0 address:813b4ad0 pc:80000340
+sig[4]:0 address:813b4ad0 pc:80000340
+sig[4]:0 address:813b4ad0 pc:80000340
+sig[4]:0 address:813b4ad0 pc:80000340
+sig[5]:0 address:813b4ad4 pc:80000340
+sig[5]:0 address:813b4ad4 pc:80000340
+sig[5]:0 address:813b4ad4 pc:80000340
+sig[5]:0 address:813b4ad4 pc:80000340
+sig[5]:0 address:813b4ad4 pc:80000340
+sig[6]:0 address:813b4ad8 pc:80000340
+sig[6]:0 address:813b4ad8 pc:80000340
+sig[6]:0 address:813b4ad8 pc:80000340
+sig[6]:0 address:813b4ad8 pc:80000340
+sig[6]:0 address:813b4ad8 pc:80000340
+sig[7]:0 address:813b4adc pc:80000340
+sig[7]:0 address:813b4adc pc:80000340
+sig[7]:0 address:813b4adc pc:80000340
+sig[7]:0 address:813b4adc pc:80000340
+sig[7]:0 address:813b4adc pc:80000340
+sig[8]:0 address:813b4ae0 pc:80000340
+sig[8]:0 address:813b4ae0 pc:80000340
+sig[8]:0 address:813b4ae0 pc:80000340
+sig[8]:0 address:813b4ae0 pc:80000340
+sig[8]:0 address:813b4ae0 pc:80000340
+sig[9]:0 address:813b4ae4 pc:80000340
+sig[9]:0 address:813b4ae4 pc:80000340
+sig[9]:0 address:813b4ae4 pc:80000340
+sig[9]:0 address:813b4ae4 pc:80000340
+sig[9]:0 address:813b4ae4 pc:80000340
+sig[10]:0 address:813b4ae8 pc:80000340
+sig[10]:0 address:813b4ae8 pc:80000340
+sig[10]:0 address:813b4ae8 pc:80000340
+sig[10]:0 address:813b4ae8 pc:80000340
+sig[10]:0 address:813b4ae8 pc:80000340
+sig[11]:0 address:813b4aec pc:80000340
+sig[11]:0 address:813b4aec pc:80000340
+sig[11]:0 address:813b4aec pc:80000340
+sig[11]:0 address:813b4aec pc:80000340
+sig[11]:0 address:813b4aec pc:80000340
+sig[12]:0 address:813b4af0 pc:80000340
+sig[12]:0 address:813b4af0 pc:80000340
+sig[12]:0 address:813b4af0 pc:80000340
+sig[12]:0 address:813b4af0 pc:80000340
+sig[12]:0 address:813b4af0 pc:80000340
+sig[13]:0 address:813b4af4 pc:80000340
+sig[13]:0 address:813b4af4 pc:80000340
+sig[13]:0 address:813b4af4 pc:80000340
+sig[13]:0 address:813b4af4 pc:80000340
+sig[13]:0 address:813b4af4 pc:80000340
+sig[14]:0 address:813b4af8 pc:80000340
+sig[14]:0 address:813b4af8 pc:80000340
+sig[14]:0 address:813b4af8 pc:80000340
+sig[14]:0 address:813b4af8 pc:80000340
+sig[14]:0 address:813b4af8 pc:80000340
+sig[15]:0 address:813b4afc pc:80000340
+sig[15]:0 address:813b4afc pc:80000340
+sig[15]:0 address:813b4afc pc:80000340
+sig[15]:0 address:813b4afc pc:80000340
+sig[15]:0 address:813b4afc pc:80000340
+sig[16]:0 address:813b4b00 pc:80000340
+sig[16]:0 address:813b4b00 pc:80000340
+sig[16]:0 address:813b4b00 pc:80000340
+sig[16]:0 address:813b4b00 pc:80000340
+sig[16]:0 address:813b4b00 pc:80000340
+sig[17]:0 address:813b4b04 pc:80000340
+sig[17]:0 address:813b4b04 pc:80000340
+sig[17]:0 address:813b4b04 pc:80000340
+sig[17]:0 address:813b4b04 pc:80000340
+sig[17]:0 address:813b4b04 pc:80000340
+sig[18]:0 address:813b4b08 pc:80000340
+sig[18]:0 address:813b4b08 pc:80000340
+sig[18]:0 address:813b4b08 pc:80000340
+sig[18]:0 address:813b4b08 pc:80000340
+sig[18]:0 address:813b4b08 pc:80000340
+sig[19]:0 address:813b4b0c pc:80000340
+sig[19]:0 address:813b4b0c pc:80000340
+sig[19]:0 address:813b4b0c pc:80000340
+sig[19]:0 address:813b4b0c pc:80000340
+sig[19]:0 address:813b4b0c pc:80000340
+sig[20]:0 address:813b4b10 pc:80000340
+sig[20]:0 address:813b4b10 pc:80000340
+sig[20]:0 address:813b4b10 pc:80000340
+sig[20]:0 address:813b4b10 pc:80000340
+sig[20]:0 address:813b4b10 pc:80000340
+sig[21]:0 address:813b4b14 pc:80000340
+sig[21]:0 address:813b4b14 pc:80000340
+sig[21]:0 address:813b4b14 pc:80000340
+sig[21]:0 address:813b4b14 pc:80000340
+sig[21]:0 address:813b4b14 pc:80000340
+sig[22]:0 address:813b4b18 pc:80000340
+sig[22]:0 address:813b4b18 pc:80000340
+sig[22]:0 address:813b4b18 pc:80000340
+sig[22]:0 address:813b4b18 pc:80000340
+sig[22]:0 address:813b4b18 pc:80000340
+sig[23]:0 address:813b4b1c pc:80000340
+sig[23]:0 address:813b4b1c pc:80000340
+sig[23]:0 address:813b4b1c pc:80000340
+sig[23]:0 address:813b4b1c pc:80000340
+sig[23]:0 address:813b4b1c pc:80000340
+sig[24]:0 address:813b4b20 pc:80000340
+sig[24]:0 address:813b4b20 pc:80000340
+sig[24]:0 address:813b4b20 pc:80000340
+sig[24]:0 address:813b4b20 pc:80000340
+sig[24]:0 address:813b4b20 pc:80000340
+sig[25]:0 address:813b4b24 pc:80000340
+sig[25]:0 address:813b4b24 pc:80000340
+sig[25]:0 address:813b4b24 pc:80000340
+sig[25]:0 address:813b4b24 pc:80000340
+sig[25]:0 address:813b4b24 pc:80000340
+sig[26]:0 address:813b4b28 pc:80000340
+sig[26]:0 address:813b4b28 pc:80000340
+sig[26]:0 address:813b4b28 pc:80000340
+sig[26]:0 address:813b4b28 pc:80000340
+sig[26]:0 address:813b4b28 pc:80000340
+sig[27]:0 address:813b4b2c pc:80000340
+sig[27]:0 address:813b4b2c pc:80000340
+sig[27]:0 address:813b4b2c pc:80000340
+sig[27]:0 address:813b4b2c pc:80000340
+sig[27]:0 address:813b4b2c pc:80000340
+sig[28]:0 address:813b4b30 pc:80000340
+sig[28]:0 address:813b4b30 pc:80000340
+sig[28]:0 address:813b4b30 pc:80000340
+sig[28]:0 address:813b4b30 pc:80000340
+sig[28]:0 address:813b4b30 pc:80000340
+sig[29]:0 address:813b4b34 pc:80000340
+sig[29]:0 address:813b4b34 pc:80000340
+sig[29]:0 address:813b4b34 pc:80000340
+sig[29]:0 address:813b4b34 pc:80000340
+sig[29]:0 address:813b4b34 pc:80000340
+sig[30]:0 address:813b4b38 pc:80000340
+sig[30]:0 address:813b4b38 pc:80000340
+sig[30]:0 address:813b4b38 pc:80000340
+sig[30]:0 address:813b4b38 pc:80000340
+sig[30]:0 address:813b4b38 pc:80000340
+sig[31]:0 address:813b4b3c pc:80000340
+sig[31]:0 address:813b4b3c pc:80000340
+sig[31]:0 address:813b4b3c pc:80000340
+sig[31]:0 address:813b4b3c pc:80000340
+sig[31]:0 address:813b4b3c pc:80000340
+sig[0]:11110000 address:813b4ac0 pc:80000388
+sig[0]:11110000 address:813b4ac0 pc:80000388
+sig[0]:11110000 address:813b4ac0 pc:80000388
+sig[0]:11110000 address:813b4ac0 pc:80000388
+sig[0]:11110000 address:813b4ac0 pc:80000388
+sig[0]:11110001 address:813b4ac0 pc:80000398
+sig[0]:11110001 address:813b4ac0 pc:80000398
+sig[0]:11110001 address:813b4ac0 pc:80000398
+sig[0]:11110001 address:813b4ac0 pc:80000398
+sig[0]:11110001 address:813b4ac0 pc:80000398
+sig[0]:11110002 address:813b4ac0 pc:80000624
+sig[0]:11110002 address:813b4ac0 pc:80000624
+sig[0]:11110002 address:813b4ac0 pc:80000624
+sig[0]:11110002 address:813b4ac0 pc:80000624
+sig[0]:11110002 address:813b4ac0 pc:80000624
+sig[0]:11110003 address:813b4ac0 pc:80000718
+sig[0]:11110003 address:813b4ac0 pc:80000718
+sig[0]:11110003 address:813b4ac0 pc:80000718
+sig[0]:11110003 address:813b4ac0 pc:80000718
+sig[0]:11110003 address:813b4ac0 pc:80000718
+sig[1]:4e20 address:813b4ac4 pc:8000071c
+sig[1]:4e20 address:813b4ac4 pc:8000071c
+sig[1]:4e20 address:813b4ac4 pc:8000071c
+sig[1]:4e20 address:813b4ac4 pc:8000071c
+sig[1]:4e20 address:813b4ac4 pc:8000071c
+sig[2]:100 address:813b4ac8 pc:80000728
+sig[2]:100 address:813b4ac8 pc:80000728
+sig[2]:100 address:813b4ac8 pc:80000728
+sig[2]:100 address:813b4ac8 pc:80000728
+sig[2]:100 address:813b4ac8 pc:80000728
+sig[3]:100 address:813b4acc pc:80000734
+sig[3]:100 address:813b4acc pc:80000734
+sig[3]:100 address:813b4acc pc:80000734
+sig[3]:100 address:813b4acc pc:80000734
+sig[3]:100 address:813b4acc pc:80000734
+sig[4]:1 address:813b4ad0 pc:80000738
+sig[4]:1 address:813b4ad0 pc:80000738
+sig[4]:1 address:813b4ad0 pc:80000738
+sig[4]:1 address:813b4ad0 pc:80000738
+sig[4]:1 address:813b4ad0 pc:80000738
+sig[5]:1 address:813b4ad4 pc:80000740
+sig[5]:1 address:813b4ad4 pc:80000740
+sig[5]:1 address:813b4ad4 pc:80000740
+sig[5]:1 address:813b4ad4 pc:80000740
+sig[5]:1 address:813b4ad4 pc:80000740
+sig[6]:81515b00 address:813b4ad8 pc:80000744
+sig[6]:81515b00 address:813b4ad8 pc:80000744
+sig[6]:81515b00 address:813b4ad8 pc:80000744
+sig[6]:81515b00 address:813b4ad8 pc:80000744
+sig[6]:81515b00 address:813b4ad8 pc:80000744
+sig[7]:81515b00 address:813b4adc pc:80000748
+sig[7]:81515b00 address:813b4adc pc:80000748
+sig[7]:81515b00 address:813b4adc pc:80000748
+sig[7]:81515b00 address:813b4adc pc:80000748
+sig[7]:81515b00 address:813b4adc pc:80000748
+sig[8]:1 address:813b4ae0 pc:80000754
+sig[8]:1 address:813b4ae0 pc:80000754
+sig[8]:1 address:813b4ae0 pc:80000754
+sig[8]:1 address:813b4ae0 pc:80000754
+sig[8]:1 address:813b4ae0 pc:80000754
+sig[9]:1 address:813b4ae4 pc:80000758
+sig[9]:1 address:813b4ae4 pc:80000758
+sig[9]:1 address:813b4ae4 pc:80000758
+sig[9]:1 address:813b4ae4 pc:80000758
+sig[9]:1 address:813b4ae4 pc:80000758
+sig[0]:11110004 address:813b4ac0 pc:800007f8
+sig[0]:11110004 address:813b4ac0 pc:800007f8
+sig[0]:11110004 address:813b4ac0 pc:800007f8
+sig[0]:11110004 address:813b4ac0 pc:800007f8
+sig[0]:11110004 address:813b4ac0 pc:800007f8
+sig[1]:0 address:813b4ac4 pc:80000804
+
+===========================
+[INFERENCE START] Sample 1/256
+===========================
+sig[1]:0 address:813b4ac4 pc:80000804
+sig[1]:0 address:813b4ac4 pc:80000804
+sig[1]:0 address:813b4ac4 pc:80000804
+sig[1]:0 address:813b4ac4 pc:80000804
+
+[OP START] Sample=0 Operator=1/193 Type=QUANTIZE
+Cycle count: 577693222
+[OP DONE] Operator=1/193 Type=QUANTIZE
+Operator cycles       : 3980438
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=2/193 Type=EXPAND_DIMS
+Cycle count: 597596422
+[OP DONE] Operator=2/193 Type=EXPAND_DIMS
+Operator cycles       : 140188
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=3/193 Type=MAX_POOL_2D
+Cycle count: 598298372
+[OP DONE] Operator=3/193 Type=MAX_POOL_2D
+Operator cycles       : 1440744
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=4/193 Type=MUL
+Cycle count: 605503102
+[OP DONE] Operator=4/193 Type=MUL
+Operator cycles       : 946843
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=5/193 Type=ADD
+Cycle count: 610238327
+[OP DONE] Operator=5/193 Type=ADD
+Operator cycles       : 1068540
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=6/193 Type=RESHAPE
+Cycle count: 615582037
+[OP DONE] Operator=6/193 Type=RESHAPE
+Operator cycles       : 6962
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=7/193 Type=EXPAND_DIMS
+Cycle count: 615617857
+[OP DONE] Operator=7/193 Type=EXPAND_DIMS
+Operator cycles       : 35191
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=8/193 Type=CONV_2D
+[CONV START] Convolution=1/46
+Cycle count: 615794822
+[OP DONE] Operator=8/193 Type=CONV_2D
+Operator cycles       : 119440037
+Operator instructions : 0
+[CONV DONE] 1/46
+
+[OP START] Sample=0 Operator=9/193 Type=CONV_2D
+[CONV START] Convolution=2/46
+Cycle count: 1212996017
+[OP DONE] Operator=9/193 Type=CONV_2D
+Operator cycles       : 29716739
+Operator instructions : 0
+[CONV DONE] 2/46
+
+[OP START] Sample=0 Operator=10/193 Type=RESHAPE
+Cycle count: 1361580722
+[OP DONE] Operator=10/193 Type=RESHAPE
+Operator cycles       : 106952
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=11/193 Type=EXPAND_DIMS
+Cycle count: 1362116492
+[OP DONE] Operator=11/193 Type=EXPAND_DIMS
+Operator cycles       : 560194
+Operator instructions : 0
+
+[OP START] Sample=0 Operator=12/193 Type=CONV_2D
+[CONV START] Convolution=3/46
+Cycle count: 1364918472
